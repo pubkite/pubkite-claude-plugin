@@ -27,7 +27,7 @@ In Claude Code:
 
 Then run `/mcp`, choose **pubkite** and sign in. Choose which workspaces Claude may use and click **Allow**.
 
-On claude.ai and Claude Desktop, add Pubkite from **Settings → Connectors**.
+On claude.ai and Claude Desktop, add Pubkite from **Settings → Connectors**. See [pubkite.com/ai-apps](https://pubkite.com/ai-apps) for every app.
 
 ## Example prompts
 
@@ -40,7 +40,7 @@ On claude.ai and Claude Desktop, add Pubkite from **Settings → Connectors**.
 
 Claude acts as you, with your role in the workspaces you chose. It can't change billing, members, settings or connected social accounts. Scheduling publishes to your real accounts, so Claude confirms first. Disconnect any time in Pubkite under **Settings → Connected apps**.
 
-- Support: https://pubkite.com/contact
+- Documentation: https://pubkite.com/ai-apps
 - Privacy policy: https://pubkite.com/privacy
 - Terms: https://pubkite.com/terms
 - Support: support@pubkite.com
