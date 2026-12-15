@@ -8,12 +8,12 @@
     "email": "support@pubkite.com",
     "url": "https://pubkite.com"
   },
-  "homepage": "https://pubkite.com/ai-apps",
+  "homepage": "https://pubkite.com",
   "repository": "https://github.com/pubkite/pubkite-claude-plugin",
   "license": "MIT",
   "keywords": ["social media", "scheduling", "instagram", "linkedin", "facebook", "content calendar", "marketing", "analytics"],
-  "documentationUrl": "https://pubkite.com/ai-apps",
-  "supportUrl": "https://pubkite.com/ai-apps#help",
+  "documentationUrl": "https://github.com/pubkite/pubkite-claude-plugin#readme",
+  "supportUrl": "https://pubkite.com/contact",
   "privacyPolicyUrl": "https://pubkite.com/privacy",
   "termsOfServiceUrl": "https://pubkite.com/terms"
 }
