@@ -6,7 +6,7 @@ Ask Claude what's scheduled this week, have it write captions in your brand voic
 
 ## What's inside
 
-- **Pubkite MCP server**: tools to list workspaces, channels and posts, read analytics and best times, use the ideas board, save drafts, schedule, edit or delete posts, and use Pubkite AI for captions, hashtags, translations and ideas.
+- **Pubkite MCP server** (`https://app.pubkite.com/mcp`): tools to list workspaces, channels and posts, read analytics and best times, use the ideas board, save drafts, schedule, edit or delete posts, and use Pubkite AI for captions, hashtags, translations and ideas.
 - **Skills**
   - `schedule-post`: write and schedule one post safely, with a confirmation step.
   - `plan-week`: build a content plan around what's already scheduled, your ideas and your best times.
@@ -16,13 +16,18 @@ Ask Claude what's scheduled this week, have it write captions in your brand voic
 
 A Pubkite account with at least one workspace and a connected social channel. [Sign up free](https://pubkite.com/sign-up).
 
-## Get started
+## Install
 
-Pubkite is listed in the Claude plugin directory. In Claude Code, open the plugin menu, search for Pubkite and add it.
+In Claude Code:
 
-Then open the MCP menu, choose **pubkite** and sign in. Choose which workspaces Claude may use and click **Allow**.
+```
+/plugin marketplace add pubkite/pubkite-claude-plugin
+/plugin install pubkite@pubkite
+```
 
-On claude.ai and Claude Desktop, add Pubkite from **Settings → Connectors**.
+Then run `/mcp`, choose **pubkite** and sign in. Choose which workspaces Claude may use and click **Allow**.
+
+On claude.ai and Claude Desktop, add Pubkite from **Settings → Connectors**. See [pubkite.com/ai-apps](https://pubkite.com/ai-apps) for every app.
 
 ## Example prompts
 
@@ -35,8 +40,7 @@ On claude.ai and Claude Desktop, add Pubkite from **Settings → Connectors**.
 
 Claude acts as you, with your role in the workspaces you chose. It can't change billing, members, settings or connected social accounts. Scheduling publishes to your real accounts, so Claude confirms first. Disconnect any time in Pubkite under **Settings → Connected apps**.
 
-- [Website](https://pubkite.com)
-- [Help and contact](https://pubkite.com/contact)
-- [Privacy policy](https://pubkite.com/privacy)
-- [Terms](https://pubkite.com/terms)
+- Documentation: https://pubkite.com/ai-apps
+- Privacy policy: https://pubkite.com/privacy
+- Terms: https://pubkite.com/terms
 - Support: support@pubkite.com
