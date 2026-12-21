@@ -18,12 +18,7 @@ A Pubkite account with at least one workspace and a connected social channel. [S
 
 ## Install
 
-In Claude Code:
-
-```
-/plugin marketplace add pubkite/pubkite-claude-plugin
-/plugin install pubkite@pubkite
-```
+Pubkite is listed in the Claude plugin directory. In Claude Code, open the plugin menu, search for Pubkite and add it.
 
 Then run `/mcp`, choose **pubkite** and sign in. Choose which workspaces Claude may use and click **Allow**.
 
